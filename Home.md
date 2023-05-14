@@ -4,6 +4,8 @@
 
 _Here will be short description about reasons to create framework, framework goals, framework possibilities and links to more detailed wiki information_
 
+| Nextcloud [serverinfo](https://github.com/nextcloud/serverinfo) app is required to be installed and enabled
+
 ## Admin Settings
 
 `cloud_py_api` admin settings contain general options, affecting for all apps, using this framework.
